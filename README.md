@@ -2,8 +2,6 @@
   <img src="client/public/images/logo.png" alt="StepWrite" width="110" />
 </p>
 
-<h1 align="center">StepWrite</h1>
-
 <p align="center">
   Adaptive planning for speech-driven text generation.<br />
   Compose emails, messages and other longer-form text by voice, hands-free and eyes-free, one question at a time.
